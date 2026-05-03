@@ -1,0 +1,32 @@
+using System;
+using System.Globalization;
+
+namespace FirstModule
+{
+    internal class Program
+    {
+        static void Main(string[] args)
+        {
+            //a. Объявить и проинициализировать 10 переменных
+            string greeting = "hello";
+            string name = "Danil";
+            string level = "beginer";
+            char letter = 'a';
+            char letter2 = 'f';
+            char letter3 = 'g';
+            int number1 = 1;
+            int number2 = 6;
+            float fnumber1 = 3.2f;
+            float fnumber2 = 5.5f;
+
+            //b. Приведение типов
+            int num1 = 2;
+            float num2 = 3.3f;
+            num1 = (int)num2;
+
+            //c. Парсинг строки в float
+            string line = "1234.10";
+            float parsNumber = float.Parse(line, CultureInfo.InvariantCulture);
+        }
+    }
+}
